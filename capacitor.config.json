@@ -1,0 +1,13 @@
+{
+  "appId": "com.toycrush.game",
+  "appName": "Toy Crush",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FFF7EC"
+  }
+}

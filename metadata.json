@@ -1,0 +1,8 @@
+{
+  "name": "Toy Crush",
+  "description": "Puzle match-3 de juguetes en 2D con combos especiales, vitrina coleccionable, desafíos de caja misteriosa y arquitectura de monetización lista para web y móvil.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
